@@ -1,4 +1,4 @@
-# 🐍 Desafios de Python - Curso em Vídeo
+eu# 🐍 Desafios de Python - Curso em Vídeo
 
 Este repositório contém todos os desafios de lógica e fundamentos que desenvolvi durante o curso de Python do Curso em Vídeo do Gustavo Guanabara.
 
