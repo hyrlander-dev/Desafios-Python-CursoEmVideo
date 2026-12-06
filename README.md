@@ -59,4 +59,4 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **042** | Verificar se três retas formam um triângulo e classificar o tipo (Equilátero, Isósceles ou Escaleno). | Condições Aninhadas e Operadores Relacionais | [Ver Código](./Mundo2/Desafio042.py) |
 | **043** | Calcular o Índice de Massa Corporal (IMC) e classificar o status de peso do usuário. | Condições Aninhadas (`elif`) e Operadores Aritméticos | [Ver Código](./Mundo2/Desafio043.py) |
 | **044** | Simular um caixa de loja aplicando descontos ou juros conforme a forma de pagamento escolhida. | Condições Aninhadas (`elif`) e Regras Financeiras | [Ver Código](./Mundo2/Desafio044.py) |
-| **045** | Criar um jogo de Pedra, Papel e Tesoura (Jokenpô) contra o computador. | Condições Aninhadas, Tuplas e Módulo `random` | [Ver Código](./Mundo2/Desafio045.py) |
+| **045** | Criar um jogo de Pedra, Papel e Tesoura (Jokenpô) contra o computado. | Condições Aninhadas, Tuplas e Módulo `random` | [Ver Código](./Mundo2/Desafio045.py) |
