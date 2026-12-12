@@ -62,4 +62,4 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **045** | Criar um jogo de Pedra, Papel e Tesoura (Jokenpô) contra o computador. | Condições Aninhadas, Tuplas e Módulo `random` | [Ver Código](./Mundo2/Desafio045.py) |
 | **046** | Exibir uma contagem regressiva de 10 até 0 com pausa de 1 segundo para feliz ano novo. | Laço de Repetição (`for`), `range` e Módulo `time` | [Ver Código](./Mundo2/Desafio046.py) |
 | **047** | Exibir todos os números pares no intervalo entre 1 e 50 de forma otimizada. | Laço `for` e Otimização de Passo (`range`) | [Ver Código](./Mundo2/Desafio047.py) |
-
+| **048** | Calcular a soma de todos os números ímpares múltiplos de 3 no intervalo de 1 até 500. | Laço `for`, Acumuladores, Contadores e Operador `%` | [Ver Código](./Mundo2/Desafio048.py) |
