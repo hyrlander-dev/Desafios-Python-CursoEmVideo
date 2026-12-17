@@ -65,5 +65,5 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **048** | Calcular a soma de todos os números ímpares múltiplos de 3 no intervalo de 1 até 500. | Laço `for`, Acumuladores, Contadores e Operador `%` | [Ver Código](./Mundo2/Desafio048.py) |
 | **049** | Refazer a tabuada de um número escolhido pelo usuário utilizando um laço de repetição `for`. | Laço `for`, `range` e Princípio DRY (Código Limpo) | [Ver Código](./Mundo2/Desafio049.py) |
 | **050** | Ler seis números inteiros e calcular a soma apenas daqueles que forem pares. | Laço `for`, Acumuladores, Contadores e Filtro Condicional | [Ver Código](./Mundo2/Desafio050.py) |
-| **051** | Ler o primeiro termo e a razão de uma Progressão Aritmética e exibir os 10 primeiros termos. | Laço `for`, `range` Dinâmico e Lógi Matemática | [Ver Código](./Mundo2/Desafio051.py) |
+| **051** | Ler o primeiro termo e a razão de uma Progressão Aritmética e exibir os 10 primeiros termos. | Laço `for`, `range` Dinâmico e Lógica Matemática | [Ver Código](./Mundo2/Desafio051.py) |
 
