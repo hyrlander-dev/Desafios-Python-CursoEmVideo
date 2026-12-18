@@ -66,4 +66,4 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **049** | Refazer a tabuada de um número escolhido pelo usuário utilizando um laço de repetição `for`. | Laço `for`, `range` e Princípio DRY (Código Limpo) | [Ver Código](./Mundo2/Desafio049.py) |
 | **050** | Ler seis números inteiros e calcular a soma apenas daqueles que forem pares. | Laço `for`, Acumuladores, Contadores e Filtro Condicional | [Ver Código](./Mundo2/Desafio050.py) |
 | **051** | Ler o primeiro termo e a razão de uma Progressão Aritmética e exibir os 10 primeiros termos. | Laço `for`, `range` Dinâmico e Lógica Matemática | [Ver Código](./Mundo2/Desafio051.py) |
-
+| **052** | Ler um número inteiro e verificar se ele é ou não um número primo. | Laço `for`, Contadores e Operador de Módulo (`%`) | [Ver Código](./Mundo2/Desafio052.py) |
