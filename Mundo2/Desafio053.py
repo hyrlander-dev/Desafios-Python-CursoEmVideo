@@ -6,4 +6,4 @@ for letra in reversed(frase2):
 if frase2 == invertida:
     print(f"Essa frase {invertida} faz sentido de tras pra frente com {frase2}")
 else:
-    print("Essa frase nao sentido")
+    print("Essa frase nao faz sentido")
