@@ -68,3 +68,4 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **051** | Ler o primeiro termo e a razão de uma Progressão Aritmética e exibir os 10 primeiros termos. | Laço `for`, `range` Dinâmico e Lógica Matemática | [Ver Código](./Mundo2/Desafio051.py) |
 | **052** | Ler um número inteiro e verificar se ele é ou não um número primo. | Laço `for`, Contadores e Operador de Módulo (`%`) | [Ver Código](./Mundo2/Desafio052.py) |
 | **053** | Ler uma frase qualquer e verificar se ela é um palíndromo, desconsiderando os espaços. | Laço `for` Reverso e Manipulação de Strings (`lower`,`reversed`) | [Ver Código](./Mundo2/Desafio053.py) |
+| **054** | Ler o ano de nascimento de 7 pessoas e contar quantas atingiram a maioridade (18 anos). | Laço `for`, Contadores e Módulo `datetime` | [Ver Código](./Mundo2/Desafio054.py) |
