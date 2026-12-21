@@ -69,3 +69,5 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **052** | Ler um número inteiro e verificar se ele é ou não um número primo. | Laço `for`, Contadores e Operador de Módulo (`%`) | [Ver Código](./Mundo2/Desafio052.py) |
 | **053** | Ler uma frase qualquer e verificar se ela é um palíndromo, desconsiderando os espaços. | Laço `for` Reverso e Manipulação de Strings (`lower`,`reversed`) | [Ver Código](./Mundo2/Desafio053.py) |
 | **054** | Ler o ano de nascimento de 7 pessoas e contar quantas atingiram a maioridade (18 anos). | Laço `for`, Contadores e Módulo `datetime` | [Ver Código](./Mundo2/Desafio054.py) |
+| **055** | Ler o peso de 5 pessoas e identificar qual foi o maior e o menor peso registrados. | Laço `for` e Comparação de Extremos | [Ver Código](./Mundo2/Desafio055.py) |
+
