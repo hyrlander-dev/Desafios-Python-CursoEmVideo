@@ -70,4 +70,4 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **053** | Ler uma frase qualquer e verificar se ela é um palíndromo, desconsiderando os espaços. | Laço `for` Reverso e Manipulação de Strings (`lower`,`reversed`) | [Ver Código](./Mundo2/Desafio053.py) |
 | **054** | Ler o ano de nascimento de 7 pessoas e contar quantas atingiram a maioridade (18 anos). | Laço `for`, Contadores e Módulo `datetime` | [Ver Código](./Mundo2/Desafio054.py) |
 | **055** | Ler o peso de 5 pessoas e identificar qual foi o maior e o menor peso registrados. | Laço `for` e Comparação de Extremos | [Ver Código](./Mundo2/Desafio055.py) |
-| **056** | Ler nome, idade e sexo de 4 pessoas e calcular média de idade, home mais velho e mulheres com menos de 20 anos. | Laço `for`, Acumuladores, Contadores e Filtros | [Ver Código](./Mundo2/Desafio056.py) |
+| **056** | Ler nome, idade e sexo de 4 pessoas e calcular média de idade, homem mais velho e mulheres com menos de 20 anos. | Laço `for`, Acumuladores, Contadores e Filtros | [Ver Código](./Mundo2/Desafio056.py) |
