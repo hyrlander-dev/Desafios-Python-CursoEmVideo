@@ -72,3 +72,4 @@ Neste módulo, avanço na lógica de programação dominando condições aninhad
 | **055** | Ler o peso de 5 pessoas e identificar qual foi o maior e o menor peso registrados. | Laço `for` e Comparação de Extremos | [Ver Código](./Mundo2/Desafio055.py) |
 | **056** | Ler nome, idade e sexo de 4 pessoas e calcular média de idade, homem mais velho e mulheres com menos de 20 anos. | Laço `for`, Acumuladores, Contadores e Filtros | [Ver Código](./Mundo2/Desafio056.py) |
 | **057** | Ler o sexo de uma pessoa e repetir a solicitação até que um valor válido (`M` ou `F`) seja digitado. | Laço `while` e Validação de Entrada de Dados | [Ver Código](./Mundo2/Desafio057.py) |
+| **058** | Evoluir o jogo da adivinhação (0 a 10) permitindo palpites contínuos até o acerto e contando tentativas. | Laço `while`, Flags Booleanas e Módulo `random` | [Ver Código](./Mundo2/Desafio058.py) |
